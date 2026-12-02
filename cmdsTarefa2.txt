@@ -1,0 +1,20 @@
+    1  pwd
+    2  ls
+    3  cd
+    4  pwd
+    5  ls
+    6  cat A-140463-notas.txt
+    7  ls -la
+    8  cd /workspaces && ls -la
+    9  cd /workspaces/LABINFO-04-26-27
+   10  ls -la
+   11  git add identificacao.txt
+   12  git commit -m "Tarefa 1: adiciona o ficheiro de identificação"
+   13  git push
+   14  mkdir js
+   15  mkdir js css
+   16  cd js
+   17  echo "//ficheiro de script" > script.js
+   18  touch ../css/style.css
+   19  cd .. && pwd
+   20  history > cmdsTarefa2.txt
